@@ -1,0 +1,56 @@
+{
+  "title": "Did the diary just watch us?",
+  "type": "Secrets and confessions",
+  "narrator": "female",
+  "captions": [
+    "I found a diary that warned me I\u2019m the next one. #storytime #fyp #foryou #drama #mystery #creepy",
+    "The attic secret deepens. Who\u2019s watching my family? #storytime #fyp #foryou #drama #survival #thriller",
+    "The diary is a live feed. What would you do? #storytime #fyp #foryou #drama #debate #verdict"
+  ],
+  "parts": [
+    "[[ATTIC \u00b7 2:13 AM]] I found a handwritten diary in my attic that says, \u201cIf you read this, you\u2019re the next one.\u201d My heart pounds. I flip it open. The ink is fresh, like it was written last night. The first page lists dates, names, and tiny sketches of my family \u2013 Mom, Dad, my little brother, even the cat. A chill crawls up my spine. [[RULE 1 \u00b7 NO READING]] I hear a floorboard creak above me. I freeze. The attic window rattles in the wind. I whisper, \u201cWho\u2019s there?\u201d No answer, just the rustle of old boxes. I turn a page and see today\u2019s date, written in black ink, followed by a line: \u201cThree minutes left.\u201d My phone buzzes in my pocket. I pull it out \u2013 zero signal. Sweat drips down my forehead. I hear a faint hum, like a hidden camera turning on. I glance at the diary again. The next line reads, \u201cShe\u2019s reading now.\u201d I gasp. The attic feels smaller, the air heavier. I hear a soft click behind the wall, like a latch opening. I stand, heart racing, and step toward the sound. My breath catches as a cold metal box slides out of the wall, blinking red. I stare at the tiny screen inside \u2013 it shows a live view of my living room, my family laughing on the couch. I realize the diary isn\u2019t a diary at all. I hear a voice, distant, counting down. [[3 MINUTES LEFT]]",
+    "[[LIVING ROOM \u00b7 2:15 AM]] My phone still dead, the screen on the box shows my mom\u2019s smile, unaware. I\u2019m frozen, the attic\u2019s cold seeping through my skin. I whisper, \u201cWhat do you want?\u201d The voice crackles, \u201cYou have ten seconds to decide.\u201d I glance at the diary, its pages turning by themselves, the next entry already forming. My brother\u2019s laugh turns into a gasp as he looks toward the kitchen. I feel the floor vibrate, a low thrum like a motor. [[RULE 2 \u00b7 HIDE OR CONFRONT]] I think of destroying the box, of burning the diary, of using it to trap whoever\u2019s watching. My dad\u2019s voice calls from the hallway, \u201cAre you okay?\u201d I can\u2019t answer. The red light flickers, showing a shadow move behind the couch. My heart hammers. I spot a small, hidden camera lens on the armrest. I reach for the diary, its cover warm, as if someone just touched it. The next line appears: \u201cShe\u2019s about to choose.\u201d I stare at the live feed; a figure in a dark hoodie steps into frame, pointing a gun at the ceiling. I hear a click \u2013 a timer beeps. I have seconds. I slam the diary shut, the sound echoing like a gunshot. The box flashes: \u201cChoice made.\u201d I gasp, waiting for the reveal. The camera angle shifts, focusing on a door that\u2019s slowly opening toward the attic. I feel a draft, the smell of stale wood. I know the watcher is about to step through. [[COUNTDOWN 5 SECONDS]]",
+    "[[ATTIC DOOR \u00b7 2:16 AM]] The attic door creaks open, a sliver of light cutting the darkness. A figure emerges, face hidden, holding the diary like a weapon. I stare, breath shallow. The diary\u2019s pages flip on their own, the newest entry typing itself in real time: \u201cThey see me now.\u201d The words appear as the figure steps forward, and I realize the ink is not ink at all \u2013 it\u2019s a digital feed projected onto the pages. The watcher lifts a small device, a transmitter, and points it at my family\u2019s photo on the wall. The room shudders, the pictures flicker, and a low hum fills the air. I realize I can use the system against them \u2013 I grab the diary, slam it shut, and the feed cuts. The figure freezes, hand hovering over the device. A second later, the device sparks and dies. The watcher drops the diary, and the pages go blank. I hear my mom\u2019s voice from downstairs, \u201cAre you okay up there?\u201d I whisper, \u201cI think we\u2019re safe\u2026 for now.\u201d The attic is silent, the only sound my own heartbeat. I stare at the blank pages, wondering who was watching and why. The question burns: do I destroy the diary and risk losing the only proof, or keep it as leverage? What would you do? #storytime #fyp #foryou #drama #verdict #debate"
+  ],
+  "scenes": [
+    [
+      "Attic ceiling low, dust motes swirling around a teenage girl opening a diary.",
+      "Close-up of diary page with handwritten warning in shaky letters.",
+      "Girl's hand trembling as she flips to a page with family sketches.",
+      "Old floorboard creaks, girl freezes mid-air.",
+      "Attic window rattles, wind blowing thin curtains.",
+      "Phone buzzing on the floor, screen dark.",
+      "Metal box slides from wall, red light blinking.",
+      "Live feed on box shows family laughing on couch."
+    ],
+    [
+      "Living room couch, family smiling, unaware of hidden camera.",
+      "Girl whispering, eyes wide, staring at red screen.",
+      "Dad's silhouette in hallway, calling her name.",
+      "Shadow moving behind couch on live feed.",
+      "Diary pages turning by themselves, ink forming words.",
+      "Close-up of ticking timer on box, red numbers flashing.",
+      "Hooded figure stepping into frame, gun pointed upward.",
+      "Girl slamming diary shut, box flashing \u2018Choice made.\u2019"
+    ],
+    [
+      "Attic door creaking open, sliver of light cutting darkness.",
+      "Figure in hoodie holding diary like a weapon.",
+      "Diary pages projecting digital feed, words appearing live.",
+      "Transmitter device glowing in the figure's hand.",
+      "Family photo on wall flickering, lights humming.",
+      "Girl grabbing diary, slamming it shut, feed cutting.",
+      "Device sparking, dropping, lights going out.",
+      "Girl alone in attic, breathing heavily, blank diary pages."
+    ]
+  ],
+  "voice": "bf_emma",
+  "premise": {
+    "type": "Secrets and confessions",
+    "hook": "I found a handwritten diary in my attic that says, 'If you read this, you\u2019re the next one.'",
+    "twist": "The diary is a live\u2011feed log of a hidden surveillance system that has been watching the narrator\u2019s family for years, and the next entry is being typed as we speak.",
+    "debate": "The audience will argue whether to confront the unknown watcher, destroy the diary, or try to use the system against whoever is behind it.",
+    "score": 85
+  },
+  "caption": "I found a diary that warned me I\u2019m the next one. #storytime #fyp #foryou #drama #mystery #creepy"
+}
