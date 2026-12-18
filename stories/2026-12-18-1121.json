@@ -1,0 +1,56 @@
+{
+  "title": "Whoever cracks the code gets a promotion",
+  "type": "Workplace power plays",
+  "narrator": "female",
+  "captions": [
+    "The CEO drops a deadly challenge. #storytime #fyp #foryou #drama #tech #office",
+    "The clock is ticking and the code is closing in. #storytime #fyp #foryou #drama #hacker #deadline",
+    "Do I take the promotion or save us all? Verdict below! #storytime #fyp #foryou #drama #ethics #choice"
+  ],
+  "parts": [
+    "[[DAY 1 \u00b7 09:00 AM]] The CEO announced: \u201cWhoever cracks the code gets a promotion \u2013 but you have forty\u2011eight hours.\u201d The room erupts. My teammate Maya leans in, eyes wide, \u201cIt\u2019s a puzzle, right?\u201d I nod, heart already hammering. [[RULE 1 \u00b7 COMPETITION]] We sprint to our desks, fingers flying over keyboards. The screen flashes green, then red. A strange string of characters appears, pulsing like a heartbeat. [[3 HOURS LEFT]] I feel the sweat on my palms. The office lights flicker, a low hum grows louder. Maya whispers, \u201cDid you hear that?\u201d A faint buzz, like a distant alarm. I glance at the clock \u2013 twenty\u2011four hours left. [[SUSPICION RISING]] Suddenly, an encrypted file drops into my folder: ransomware.exe. My stomach drops. The file reads, \u201cDecrypt or lose everything.\u201d I glance at the CEO\u2019s smug smile on the conference screen. He\u2019s watching us like predators. I type, \u201cWhat does this even mean?\u201d The code mutates, letters scrambling faster. [[5 MINUTES LEFT]] My phone vibrates. A text from an unknown number: \u201cYou\u2019re close. Stop now or everyone loses data.\u201d I freeze. The office door slams shut, echoing through the hallway. A cold draft brushes my neck. I hear a distant siren, far away, but growing. I look at Maya \u2013 she\u2019s staring at the screen, eyes glazed. The clock ticks. I realize the challenge isn\u2019t a game; it\u2019s a trap. I swallow hard, ready to decide.",
+    "[[DAY 1 \u00b7 22:30]] The stakes are crystal clear: crack the ransomware or watch the company\u2019s data vanish. I stare at the code, each line a ticking bomb. Maya leans over, whispering, \u201cIf we solve it, we get that promotion.\u201d I nod, but the weight of every coworker\u2019s files presses on my chest. [[RULE 2 \u00b7 ETHICS]] I pull up the server logs. A hidden IP flashes\u2014our own CEO\u2019s private address. My breath catches. He\u2019s the one who planted the malware. [[6 HOURS LEFT]] I type a back\u2011door, hoping to trace the source. The screen freezes, then a pop\u2011up: \u201cAccess granted. Download the master key?\u201d My fingers tremble. I open the file and see a list of accounts, each with a dollar amount. Millions siphoned, hidden in offshore accounts. The CEO\u2019s smile on the live feed turns into a cold stare. \u201cYou\u2019re getting close,\u201d he says, voice echoing through the speakers. I slam my laptop shut, but the buzz of the office never stops. The air smells like burnt coffee and tension. [[30 MINUTES LEFT]] My phone buzzes again: \u201cLast chance. Submit the key, get the promotion.\u201d I glance at Maya, her face pale, eyes pleading. The clock on the wall blinks forty\u2011nine minutes. I can hand over the key, walk out with a title, or expose the CEO and lose everything. I hear footsteps outside the conference room, heavy and deliberate. The door cracks open. I brace for what comes next.",
+    "[[DAY 2 \u00b7 02:00 AM]] The clock is winding down, the CEO\u2019s voice booming, \u201cGive me the key or watch everything die.\u201d I stare at the glowing screen, the master key pulsing like a heart. I realize the only way to stop the ransomware is to delete the key and broadcast the CEO\u2019s crimes. I take a breath, feeling the weight of every file, every colleague\u2019s future. [[FINAL CHOICE]] I type a command: DELETE KEY; SEND EVIDENCE TO ALL EMPLOYEES. My finger hovers, then hits enter. The office lights flicker, then go dark. A low whine rises from the servers, then a deafening silence. My phone lights up with a flood of messages\u2014\u201cWhat happened?\u201d \u201cDid we lose everything?\u201d The CEO\u2019s face flashes on the screen, eyes wide, mouth opening in a silent scream. I watch as the ransomware collapses, data safe but the promotion gone. Maya looks at me, tears in her eyes, \u201cYou did it.\u201d I nod, feeling both relief and dread. The police badge icon appears on my desktop, a notice of an internal investigation. I hear the distant wail of sirens outside. I realize I\u2019ve sacrificed my dream for the truth. The clock reads zero. I sit back, heart still pounding, hearing the faint hum of the building settle. I turn to the camera, voice steady, \u201cSo\u2026 was I wrong to give up the promotion and expose the CEO?\u201d"
+  ],
+  "scenes": [
+    [
+      "CEO standing at podium, sleek suit, pointing dramatically",
+      "Open office, rows of desks, employees focused on screens",
+      "Maya, short curly hair, leaning over a laptop",
+      "Close\u2011up of a computer screen showing a green\u2011red code pulse",
+      "Clock on wall showing 09:00 AM",
+      "Phone vibrating on a cluttered desk",
+      "Door slamming shut, shadowed hallway",
+      "Narrator\u2019s hand hovering over keyboard, tense expression"
+    ],
+    [
+      "Server room with blinking lights, cables everywhere",
+      "CEO\u2019s smug face on a large monitor, eyes narrowed",
+      "Maya whispering, eyes wide, clutching a coffee mug",
+      "Laptop screen displaying encrypted ransomware file",
+      "Clock showing 22:30, red digits",
+      "Footsteps approaching the conference door, shoes on carpet",
+      "Narrator\u2019s face illuminated by screen glow, furrowed brow",
+      "Close\u2011up of a text message on phone: \u201cLast chance\u201d"
+    ],
+    [
+      "Darkened office, only monitor light on narrator\u2019s face",
+      "CEO\u2019s shocked expression on the main screen",
+      "Maya with tears, reaching out to narrator",
+      "Computer terminal showing \u201cDELETE KEY; SEND EVIDENCE\u201d command",
+      "Silhouette of police badge icon appearing on screen",
+      "Clock reading 02:00 AM, digits blinking",
+      "Outside view of sirens flashing red lights",
+      "Narrator looking directly at camera, questioning expression"
+    ]
+  ],
+  "voice": "af_bella",
+  "premise": {
+    "type": "Workplace power plays",
+    "hook": "The CEO announced: 'Whoever cracks the code gets a promotion \u2013 but you have 48\u202fhours.'",
+    "twist": "The code is a ransomware that will erase every employee\u2019s data, and the only way to stop it is to sacrifice the promotion and expose the CEO\u2019s own illegal scheme.",
+    "debate": "Commenters will clash over loyalty to personal ambition versus collective responsibility, and whether the narrator should betray the company.",
+    "score": 80
+  },
+  "caption": "The CEO drops a deadly challenge. #storytime #fyp #foryou #drama #tech #office"
+}
