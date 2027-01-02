@@ -340,5 +340,10 @@
     "date": "2027-01-01",
     "title": "I was the only one to stop the alarm",
     "type": "Suspense Thriller"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Did the Airbnb Host Warn You Correctly?",
+    "type": "Something is wrong"
   }
 ]
